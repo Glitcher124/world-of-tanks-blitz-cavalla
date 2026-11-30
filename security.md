@@ -5,7 +5,7 @@
 Download the **World of Tanks Blitz** pack: a spoofer for Wargaming AC bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/8QGmurlL1MmZp1WBz"><img src="button.svg" alt="Read the guide" height="46"></a>
+  <a href="https://share.google/fYC6fD4v9634m2qqD"><img src="button.svg" alt="Read the guide" height="46"></a>
 </p>
 
 ## 🔄 Sharing And Receiving Configurations
