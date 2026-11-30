@@ -186,7 +186,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*World of Tanks Blitz · Updated 2026-11-29 · Shared under the MIT License*
+*World of Tanks Blitz · Updated 2026-11-30 · Shared under the MIT License*
 
 
-Updated 2026-11-29.
+Updated 2026-11-30.
